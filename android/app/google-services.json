@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130242035197",
+    "project_id": "flash-chat-85319",
+    "storage_bucket": "flash-chat-85319.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130242035197:android:72c05b072d89e41f506d94",
+        "android_client_info": {
+          "package_name": "com.ahmed.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfMjgzibUUacTAQoTLK6yhRZ0GwALbPm4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
